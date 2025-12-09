@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "scheme": "acme",
+    "plugins": [
+      "expo-router"
+    ],
+    "name": "react-native-animation",
+    "slug": "react-native-animation",
+    "android": {
+      "package": "com.manas_singh19.reactnativeanimation"
+    },
+    "ios": {
+      "bundleIdentifier": "reactnativeanimation"
+    }
+  }
+}
